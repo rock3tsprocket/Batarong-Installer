@@ -49,5 +49,5 @@ os.system("cp -r themes/TWM-fonts /usr/share/fonts") if os.path.exists("themes/T
 os.system("cp -r themes/TWM-icons /usr/share/icons") if os.path.exists("themes/TWM-icons") else print("warning: TWM-icons not found")
 os.system("cp -r themes/TWM-theme /usr/share/themes") if os.path.exists("themes/TWM-theme") else print("warning: TWM-theme not found")
 
-os.chmod("/usr/local/bin/batarongos-welcome", 0775)
+os.chmod("/usr/local/bin/batarongos-welcome", 775)
 
