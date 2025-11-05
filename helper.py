@@ -29,7 +29,7 @@ $2===**+*#$1%%%%+===-========++++==  *++=-:.
       -:=*###%%%%%%**+-=*##%%####
                    *-:-+*###%%%%#""")
 try: os.makedirs("/usr/local/bin")
-except FileExistsError:: pass
+except FileExistsError: pass
 with open("/usr/local/bin/batarongos-welcome", 'w') as f:
     f.write("""#!/bin/bash
 FLAG="$HOME/.batarongos_first_login_done"
